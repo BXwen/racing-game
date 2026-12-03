@@ -1,8 +1,9 @@
-// Neon Night Loop v2 — hand-written Canvas 2D night-city circuit racer, built for the second blind round.
-// Four cars, three laps: the cyan car chases the magenta rival through hairpins and S-curves.
-// Entry note (Neon Night Loop, racing bounty): this main.ts is the kit starter's
-// hand-in program, kept as handed out except for this note. It copies game/ and
-// screenshots/ beside it to /output and writes /output/dossier.json.
+// Neon Night Loop — a night race under neon for make.fun's racing bounty.
+// Top-down circuit, drawn with plain Canvas 2D and zero dependencies.
+// Four cars on the grid, three laps to the flag, rain-slick streets glowing.
+// This file is the entrypoint: it hands game/ and screenshots/ to /output
+// and writes the dossier the judges read. Nothing else in here changed;
+// the starter's hand-in logic stays exactly as the kit shipped it.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
