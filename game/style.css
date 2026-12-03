@@ -1,0 +1,35 @@
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#050a18}
+body{font-family:Inter,"Noto Sans SC",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#f2fcff}
+#stage{position:relative;width:1280px;height:720px;max-width:100vw;max-height:100vh;margin:0 auto;overflow:hidden;background:#050a18}
+#game{display:block;width:100%;height:100%}
+.hud{position:absolute;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:flex-start;padding:14px 20px;pointer-events:none;color:#eafaff;text-shadow:0 2px 4px #020612,0 0 14px #001b38}
+.hud .pos,.hud .lap,.hud .speed{display:flex;flex-direction:column;gap:2px;min-width:150px}
+.hud .lap{text-align:center;align-items:center}
+.hud .speed{text-align:right;align-items:flex-end}
+.hud span,.hud small{font-size:13px;font-weight:800;letter-spacing:.14em;color:#a8ecff}
+.hud .pos strong,.hud .lap strong,.hud .speed strong{font-size:30px;line-height:1.08;font-weight:1000;letter-spacing:.035em;color:#fff;text-shadow:0 2px 4px #020612,0 0 18px #00dfff}
+.hud .pos strong{color:#79f5ff}
+.hud .speed strong{color:#fff0a5}
+.hud .lap small,.hud .speed small{font-size:11px;color:#d4f8ff}
+.progress{position:absolute;left:20px;right:20px;top:86px;height:5px;border:1px solid rgba(173,243,255,.42);border-radius:8px;background:rgba(4,15,34,.78);overflow:hidden}
+#progressFill{height:100%;width:0;background:linear-gradient(90deg,#00eaff,#ff36c4);box-shadow:0 0 12px #00eaff}
+#progressLabel{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+.overlay{position:absolute;inset:0;z-index:10;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:34px;color:#f5fdff;background:rgba(3,8,22,.84);text-shadow:0 2px 6px #000,0 0 20px rgba(0,222,255,.22)}
+.hidden{display:none!important}
+.overlay .eyebrow{margin:0 0 12px;color:#75f6ff;font-size:14px;font-weight:900;letter-spacing:.28em}
+#titleCard h1{margin:0;color:#fff;font-size:clamp(52px,8vw,94px);line-height:1.05;font-weight:1000;letter-spacing:.08em;text-shadow:0 0 14px #00eaff,0 0 38px rgba(255,54,196,.9)}
+#titleCard .english{margin:8px 0 20px;color:#ff9fe5;font-size:clamp(15px,2vw,22px);font-weight:900;letter-spacing:.32em}
+#titleCard .intro{margin:0 0 12px;font-size:20px;font-weight:700}
+#titleCard .keys{margin:0 0 26px;color:#b8d5e8;font-size:14px}
+.overlay button{border:1px solid #66f4ff;border-radius:999px;padding:13px 27px;background:linear-gradient(100deg,#06354c,#4b1552);color:#fff;font:inherit;font-size:16px;font-weight:800;box-shadow:0 0 20px rgba(0,224,255,.35);cursor:pointer}
+.overlay button:hover{filter:brightness(1.2)}
+#finishCard{position:absolute;inset:0;background:rgba(3,8,22,.96);text-shadow:0 2px 5px #000,0 0 18px rgba(0,223,255,.25)}
+#finishCard:before{content:"";position:absolute;z-index:0;top:50%;left:50%;transform:translate(-50%,-50%);width:min(650px,90vw);height:min(500px,86vh);border:2px solid #5af4ff;border-radius:28px;background:#071226;box-shadow:0 0 40px #00dfff,0 0 100px #ff36c4}
+#finishCard>*{position:relative;z-index:1}
+#finishCard .eyebrow{margin:0 0 18px}
+#finishCard h2{margin:0 0 12px;color:#fff;font-size:clamp(64px,9vw,112px);line-height:1;font-weight:1000;letter-spacing:.06em;text-shadow:0 0 18px #00eaff,0 0 45px #ff36c4}
+#finishCard #place{color:#fff0a5;font-size:28px;font-weight:1000;letter-spacing:.08em}
+#finishCard p:not(.eyebrow){margin:10px 0;color:#d6edff;font-size:18px;font-weight:700}
+#finishCard button{margin-top:14px}
+#toast{position:absolute;z-index:7;left:50%;bottom:74px;transform:translateX(-50%);color:#fff0a5;font-size:24px;font-weight:1000;text-shadow:0 2px 5px #000,0 0 18px #ff36c4;pointer-events:none}

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>霓虹夜环 · Neon Night Loop</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main id="stage" aria-label="霓虹夜环赛车游戏">
+  <canvas id="game" width="1280" height="720" aria-label="俯视霓虹城市赛道"></canvas>
+  <header class="hud" id="hud">
+    <div class="pos"><span>名次</span><strong id="pos">POS 1/4</strong></div>
+    <div class="lap"><strong id="lap">LAP 1/3</strong><small id="lapTime">00:00.0</small></div>
+    <div class="speed"><span>速度</span><strong id="speed">SPEED 000</strong><small>KM/H</small></div>
+    <div class="progress"><div id="progressFill"></div><span id="progressLabel">赛道进度</span></div>
+  </header>
+  <section id="titleCard" class="overlay">
+    <p class="eyebrow">MIDNIGHT CITY · 3 LAPS</p><h1>霓虹夜环</h1><p class="english">NEON NIGHT LOOP</p>
+    <p class="intro">雨后的城市环道，四车同场，三圈决胜。</p>
+    <p class="keys">WASD / 方向键 驾驶　·　空格 / S 刹车　·　P 暂停　·　M 静音</p>
+    <button id="startButton">点击或按任意键开始</button>
+  </section>
+  <section id="finishCard" class="overlay hidden"><p class="eyebrow">NEON NIGHT LOOP</p><h2>FINISH!</h2><strong id="place">1st PLACE</strong><p id="resultTime"></p><p id="bestLap"></p><button id="restartButton">按 R 再跑一圈</button></section>
+  <div id="toast" aria-live="polite"></div>
+</main>
+<script type="module" src="./src/game.js"></script>
+</body>
+</html>
